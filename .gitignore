@@ -1,0 +1,37 @@
+# ---- .NET ----
+bin/
+obj/
+.vs/
+*.user
+*.pubxml
+*.pubxml.user
+*.publishsettings
+PublishProfiles/
+
+# أسرار — لا تُرفع أبدًا
+appsettings.Production.json
+appsettings.Development.json
+
+# ملف تطبيق الأندرويد (يُستضاف على الخادم وليس في المستودع)
+*.apk
+*.aab
+
+# ---- Node / Expo ----
+node_modules/
+.expo/
+dist/
+web-build/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+npm-debug.*
+.env*.local
+
+# نسخة الويب المبنية (تُولَّد بـ npm run build:web)
+backend/Adhkar.Api/wwwroot/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

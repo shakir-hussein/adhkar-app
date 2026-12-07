@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Adhkar.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.11" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="8.0.11" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- خطوط نسخة الويب موجودة داخل مسار اسمه node_modules، و.NET يستثنيه افتراضيًا من النشر -->
+    <Content Include="wwwroot\assets\node_modules\**\*" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- ملف تطبيق الأندرويد (adhkar.apk) يُرفع مع الخادم -->
+    <None Update="downloads\**" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

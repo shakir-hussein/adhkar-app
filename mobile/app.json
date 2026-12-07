@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "سجل الأذكار",
+    "slug": "adhkar-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aburashid.adhkar"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0e4a36",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.aburashid.adhkar"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "سجل الأذكار والعبادات",
+      "shortName": "الأذكار",
+      "lang": "ar",
+      "themeColor": "#0e4a36",
+      "backgroundColor": "#0e4a36"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "scheme": "adhkar",
+    "backgroundColor": "#0e4a36",
+    "extra": {
+      "apiUrl": "https://adhkar-aburashid.runasp.net"
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0e4a36"
+    }
+  }
+}
